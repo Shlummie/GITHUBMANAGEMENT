@@ -1,0 +1,21 @@
+{
+  "sourceRoot": "%USERPROFILE%\\projects",
+  "repositories": [
+    {
+      "name": "example-cli",
+      "source": "ExampleCli",
+      "items": ["src", "tests", "README.md", "requirements.txt"]
+    },
+    {
+      "name": "example-desktop-app",
+      "source": "ExampleApp",
+      "items": ["app", "package.json", "package-lock.json", "README.md", "Start_App.cmd"],
+      "renames": { "Start_App.cmd": "Start_Example_Desktop_App.cmd" }
+    },
+    {
+      "name": "example-library",
+      "source": "ExampleLibrary",
+      "history": true
+    }
+  ]
+}
